@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects — Yurii Paral</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Work+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        .projects-hero {
+            padding: calc(var(--space-xl) + var(--space-lg)) var(--space-md) var(--space-lg);
+            background: var(--gray-100);
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .projects-hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .filter-tags {
+            display: flex;
+            gap: var(--space-sm);
+            flex-wrap: wrap;
+            margin: var(--space-md) 0;
+        }
+
+        .filter-tag {
+            padding: var(--space-xs) var(--space-sm);
+            background: white;
+            border: 2px solid var(--gray-300);
+            font-family: var(--font-display);
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-tag:hover,
+        .filter-tag.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .projects-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--space-lg) var(--space-md);
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: var(--space-md);
+        }
+
+        .project-card {
+            background: white;
+            border: 2px solid var(--gray-200);
+            transition: var(--transition);
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .project-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-4px);
+        }
+
+        .project-card-image {
+            aspect-ratio: 4 / 3;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-card-tag {
+            position: absolute;
+            top: var(--space-sm);
+            left: var(--space-sm);
+            padding: var(--space-xs) var(--space-sm);
+            background: var(--black);
+            color: white;
+            font-family: var(--font-display);
+            font-size: 0.625rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            z-index: 10;
+        }
+
+        .project-card-content {
+            padding: var(--space-md);
+        }
+
+        .project-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: var(--space-xs);
+        }
+
+        .project-card-meta {
+            font-family: var(--font-display);
+            font-size: 0.75rem;
+            color: var(--gray-700);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: var(--space-sm);
+        }
+
+        .project-card p {
+            font-size: 0.9375rem;
+            line-height: 1.6;
+            color: var(--gray-700);
+        }
+
+        .project-stats {
+            display: flex;
+            gap: var(--space-md);
+            margin-top: var(--space-sm);
+            padding-top: var(--space-sm);
+            border-top: 1px solid var(--gray-200);
+        }
+
+        .project-stat {
+            font-family: var(--font-display);
+            font-size: 0.75rem;
+            color: var(--gray-700);
+        }
+
+        .project-stat strong {
+            color: var(--primary);
+            margin-right: 0.25rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-left">
+            <a href="index.html" class="logo">YURII PARAL</a>
+        </div>
+        <div class="nav-right">
+            <a href="index.html#work">Work</a>
+            <a href="all-projects.html">All Projects</a>
+            <a href="index.html#about">About</a>
+            <a href="https://www.behance.net/yuraparal" target="_blank">Behance</a>
+        </div>
+    </nav>
+
+    <div class="projects-hero">
+        <div class="projects-hero-content">
+            <h1 style="font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 800; margin-bottom: var(--space-sm);">
+                All Projects
+            </h1>
+            <p style="font-size: 1.125rem; color: var(--gray-700); max-width: 600px;">
+                Complete portfolio spanning performance creative, UX/UI design, 
+                and digital marketing across various industries.
+            </p>
+            <div class="filter-tags">
+                <button class="filter-tag active" data-filter="all">All</button>
+                <button class="filter-tag" data-filter="performance">Performance Creative</button>
+                <button class="filter-tag" data-filter="ux-ui">UX/UI Design</button>
+                <button class="filter-tag" data-filter="web">Web Design</button>
+                <button class="filter-tag" data-filter="mobile">Mobile</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="projects-grid">
+        <!-- MEGOGO -->
+        <a href="megogo-case.html" class="project-card" data-category="performance">
+            <div class="project-card-image">
+                <div class="project-card-tag">Featured</div>
+                <div class="placeholder-image megogo" style="aspect-ratio: 4/3;">
+                    <div class="image-label">MEGOGO UEFA Campaign</div>
+                </div>
+            </div>
+            <div class="project-card-content">
+                <h3>MEGOGO: UEFA Champions League</h3>
+                <p class="project-card-meta">Performance Campaign • 2025</p>
+                <p>High-velocity production for major sports streaming event. 200+ assets in 48 hours across 6 markets.</p>
+                <div class="project-stats">
+                    <span class="project-stat"><strong>10K+</strong> Ads</span>
+                    <span class="project-stat"><strong>2.3x</strong> CTR</span>
+                    <span class="project-stat"><strong>8</strong> Languages</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- Workly Dashboard -->
+        <a href="https://www.behance.net/gallery/213846443/User-friendly-dashboard-interface-design-Workly" target="_blank" class="project-card" data-category="ux-ui web">
+            <div class="project-card-image">
+                <div class="placeholder-image workly" style="aspect-ratio: 4/3;">
+                    <div class="image-label">Workly Dashboard</div>
+                </div>
+            </div>
+            <div class="project-card-content">
+                <h3>Workly: Productivity Dashboard</h3>
+                <p class="project-card-meta">UX/UI Design • 2024</p>
+                <p>User-friendly task management dashboard balancing information density with usability.</p>
+                <div class="project-stats">
+                    <span class="project-stat"><strong>99</strong> Appreciations</span>
+                    <span class="project-stat"><strong>172</strong> Views</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- Space Nexus -->
+        <a href="https://www.behance.net/gallery/209120715/Website-design-for-space-nexus" target="_blank" class="project-card" data-category="web">
+            <div class="project-card-image">
+                <div class="placeholder-image space" style="aspect-ratio: 4/3;">
+                    <div class="image-label">Space Nexus</div>
+                </div>
+            </div>
+            <div class="project-card-content">
+                <h3>Space Nexus: Website Design</h3>
+                <p class="project-card-meta">Landing Page • 2024</p>
+                <p>Modern landing page design for space technology platform with futuristic aesthetic.</p>
+                <div class="project-stats">
+                    <span class="project-stat"><strong>23</strong> Appreciations</span>
+                    <span class="project-stat"><strong>289</strong> Views</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- MindfulEase -->
+        <a href="https://www.behance.net/gallery/189838951/Meditation-Apps-MindfulEase" target="_blank" class="project-card" data-category="ux-ui mobile">
+            <div class="project-card-image">
+                <div class="placeholder-image mindful" style="aspect-ratio: 4/3;">
+                    <div class="image-label">MindfulEase App</div>
+                </div>
+            </div>
+            <div class="project-card-content">
+                <h3>MindfulEase: Meditation App</h3>
+                <p class="project-card-meta">Mobile App • 2023</p>
+                <p>Calming meditation app interface designed to reduce cognitive load through minimalism.</p>
+                <div class="project-stats">
+                    <span class="project-stat"><strong>20</strong> Appreciations</span>
+                    <span class="project-stat"><strong>148</strong> Views</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- ZIDE Studio -->
+        <a href="https://www.behance.net/gallery/209120413/Interior-ZIDE-studio" target="_blank" class="project-card" data-category="web">
+            <div class="project-card-image">
+                <div class="placeholder-image" style="aspect-ratio: 4/3; background: linear-gradient(135deg, #F59E0B 0%, #EF4444 100%); border: none;">
+                    <div class="image-label">ZIDE Interior Studio</div>
+                </div>
+            </div>
+            <div class="project-card-content">
+                <h3>ZIDE: Interior Studio Website</h3>
+                <p class="project-card-meta">Web Design • 2024</p>
+                <p>Visual identity and web presence for interior design studio.</p>
+                <div class="project-stats">
+                    <span class="project-stat"><strong>6</strong> Appreciations</span>
+                    <span class="project-stat"><strong>58</strong> Views</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- Obre (placeholder for future case study) -->
+        <div class="project-card" data-category="ux-ui web">
+            <div class="project-card-image">
+                <div class="project-card-tag">Coming Soon</div>
+                <div class="placeholder-image" style="aspect-ratio: 4/3; background: linear-gradient(135deg, #00CC66 0%, #0066FF 100%); border: none;">
+                    <div class="image-label">Obre B2B Platform</div>
+                </div>
+            </div>
+            <div class="project-card-content">
+                <h3>Obre: B2B SaaS Platform</h3>
+                <p class="project-card-meta">UX/UI Design • 2024</p>
+                <p>Complete design system for two-sided property maintenance marketplace.</p>
+                <div class="project-stats">
+                    <span class="project-stat"><strong>Case Study</strong> In Progress</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 Yurii Paral. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="mailto:urijparal@gmail.com">Email</a>
+                <a href="https://www.linkedin.com/in/yurii-paral-3a7089297" target="_blank">LinkedIn</a>
+                <a href="https://www.behance.net/yuraparal" target="_blank">Behance</a>
+                <a href="https://djinni.co/q/63d868e2d9/" target="_blank">Djinni</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Filter functionality
+        const filterTags = document.querySelectorAll('.filter-tag');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterTags.forEach(tag => {
+            tag.addEventListener('click', () => {
+                const filter = tag.dataset.filter;
+                
+                // Update active state
+                filterTags.forEach(t => t.classList.remove('active'));
+                tag.classList.add('active');
+                
+                // Filter projects
+                projectCards.forEach(card => {
+                    if (filter === 'all') {
+                        card.style.display = 'block';
+                    } else {
+                        const categories = card.dataset.category || '';
+                        if (categories.includes(filter)) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
